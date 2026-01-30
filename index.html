@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daily Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="planner">
+
+  <!-- Top Bar -->
+  <div class="top">
+    <div>
+      <h1>Daily Planner</h1>
+      <p id="dateTime"></p>
+    </div>
+
+    <!-- Progress Card -->
+    <div class="progress-card">
+      <svg width="80" height="80">
+        <circle cx="40" cy="40" r="34"></circle>
+        <circle cx="40" cy="40" r="34" id="progressCircle"></circle>
+      </svg>
+      <span id="progressText">0%</span>
+    </div>
+  </div>
+
+  <!-- Add Task -->
+  <div class="add-task">
+    <input type="text" id="taskInput" placeholder="What’s the task?" />
+    <input type="time" id="timeInput" />
+    <select id="priority">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <!-- Tasks -->
+  <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
